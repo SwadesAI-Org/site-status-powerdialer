@@ -5644,7 +5644,7 @@
       "updates": []
     },
     {
-      "id": "6be3b2df-9f6f-4e2f-a13a-33c15418f47b",
+      "id": "4677aaa0-e25b-4ccb-bd04-bd6facb3b46b",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-12-03T21:22:46.000Z",
@@ -5652,7 +5652,7 @@
       "updates": []
     },
     {
-      "id": "4bb94f30-c51b-4d95-85e5-13b36ff19231",
+      "id": "4c124a49-b4ac-470c-83ee-68d3fa4b20ef",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-12-03T21:22:46.000Z",
@@ -5668,7 +5668,7 @@
       "updates": []
     },
     {
-      "id": "4677aaa0-e25b-4ccb-bd04-bd6facb3b46b",
+      "id": "4bb94f30-c51b-4d95-85e5-13b36ff19231",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-12-03T21:22:46.000Z",
@@ -5676,7 +5676,7 @@
       "updates": []
     },
     {
-      "id": "4c124a49-b4ac-470c-83ee-68d3fa4b20ef",
+      "id": "6be3b2df-9f6f-4e2f-a13a-33c15418f47b",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-12-03T21:22:46.000Z",
@@ -7562,19 +7562,19 @@
       "updates": []
     },
     {
-      "id": "ffa4d23d-42f7-4131-a1e9-48f710e833c6",
-      "impact": "Major outage",
-      "state": "resolved",
-      "started_at": "2026-11-26T12:47:38.000Z",
-      "ended_at": "2026-11-26T12:47:38.000Z",
-      "updates": []
-    },
-    {
       "id": "7b151ff9-7a45-4512-ba96-54b702d7df0b",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-11-26T12:47:38.000Z",
       "ended_at": "2026-11-26T13:37:49.000Z",
+      "updates": []
+    },
+    {
+      "id": "ffa4d23d-42f7-4131-a1e9-48f710e833c6",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-26T12:47:38.000Z",
+      "ended_at": "2026-11-26T12:47:38.000Z",
       "updates": []
     },
     {
@@ -7941,7 +7941,7 @@
       "updates": []
     },
     {
-      "id": "a9b04dad-5f96-4bdd-b249-2b2856f73fde",
+      "id": "3db43817-5899-4f50-89c6-ec8e3aa3bca1",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-11-24T15:47:34.000Z",
@@ -7949,7 +7949,7 @@
       "updates": []
     },
     {
-      "id": "3db43817-5899-4f50-89c6-ec8e3aa3bca1",
+      "id": "a9b04dad-5f96-4bdd-b249-2b2856f73fde",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-11-24T15:47:34.000Z",
@@ -8018,7 +8018,7 @@
       "updates": []
     },
     {
-      "id": "7d004af1-a335-47b2-a7ee-2e4a9f77397e",
+      "id": "472de564-70dd-466a-95d3-c682c52b7f11",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-11-23T22:03:06.000Z",
@@ -8026,7 +8026,7 @@
       "updates": []
     },
     {
-      "id": "472de564-70dd-466a-95d3-c682c52b7f11",
+      "id": "7d004af1-a335-47b2-a7ee-2e4a9f77397e",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-11-23T22:03:06.000Z",
@@ -8095,7 +8095,7 @@
       "updates": []
     },
     {
-      "id": "24a16ad7-ff48-4b40-a7c3-5bae17c39564",
+      "id": "4afad81f-fd86-45da-9ac2-e601cbcac469",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-11-23T17:44:18.000Z",
@@ -8103,7 +8103,7 @@
       "updates": []
     },
     {
-      "id": "4afad81f-fd86-45da-9ac2-e601cbcac469",
+      "id": "24a16ad7-ff48-4b40-a7c3-5bae17c39564",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-11-23T17:44:18.000Z",
@@ -8268,19 +8268,19 @@
       "updates": []
     },
     {
-      "id": "6dc78fd0-d859-4951-9da8-da64cd23474c",
-      "impact": "Major outage",
-      "state": "resolved",
-      "started_at": "2026-11-23T12:42:57.000Z",
-      "ended_at": "2026-11-25T17:40:05.000Z",
-      "updates": []
-    },
-    {
       "id": "f2d21ffc-be7b-4080-95d1-92b4ded70698",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-11-23T12:42:57.000Z",
       "ended_at": "2026-11-25T18:12:30.000Z",
+      "updates": []
+    },
+    {
+      "id": "6dc78fd0-d859-4951-9da8-da64cd23474c",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-23T12:42:57.000Z",
+      "ended_at": "2026-11-25T17:40:05.000Z",
       "updates": []
     },
     {
@@ -8322,6 +8322,10 @@
       "started_at": "2026-11-22T16:17:51.000Z",
       "ended_at": null,
       "updates": [
+        {
+          "at": "2026-12-28T05:39:59.861Z",
+          "words": "A problem affecting PowerDialer.ai that we fixed earlier has come back, and we are working on it again. It began 36 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
+        },
         {
           "at": "2026-12-28T05:05:45.059Z",
           "words": "A problem affecting PowerDialer.ai that we fixed earlier has come back, and we are working on it again. It began 36 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
@@ -8570,7 +8574,7 @@
       "updates": []
     },
     {
-      "id": "e8bf8fd5-b503-4f96-a0e5-d630e981352c",
+      "id": "a4c9abe3-c55f-48b8-ae8f-27d08584c109",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-11-09T13:49:52.000Z",
@@ -8578,7 +8582,7 @@
       "updates": []
     },
     {
-      "id": "a4c9abe3-c55f-48b8-ae8f-27d08584c109",
+      "id": "e8bf8fd5-b503-4f96-a0e5-d630e981352c",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-11-09T13:49:52.000Z",
@@ -8698,19 +8702,19 @@
       "updates": []
     },
     {
-      "id": "8f9b9223-c1f9-4170-8ac3-8701899651a2",
-      "impact": "Major outage",
-      "state": "resolved",
-      "started_at": "2026-11-02T15:33:49.000Z",
-      "ended_at": "2026-11-06T22:31:32.000Z",
-      "updates": []
-    },
-    {
       "id": "a2714933-b359-4030-bc17-acb3ff81188e",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-11-02T15:33:49.000Z",
       "ended_at": "2026-11-06T21:29:19.000Z",
+      "updates": []
+    },
+    {
+      "id": "8f9b9223-c1f9-4170-8ac3-8701899651a2",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-02T15:33:49.000Z",
+      "ended_at": "2026-11-06T22:31:32.000Z",
       "updates": []
     },
     {
@@ -8762,19 +8766,19 @@
       "updates": []
     },
     {
-      "id": "782a6901-20f1-47af-ab9d-f6635ae2ad2f",
-      "impact": "Major outage",
-      "state": "resolved",
-      "started_at": "2026-10-14T16:22:36.000Z",
-      "ended_at": "2026-10-16T22:49:58.000Z",
-      "updates": []
-    },
-    {
       "id": "081aeb30-72b2-4c9d-9add-e55985456d5f",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-10-14T16:22:36.000Z",
       "ended_at": "2026-10-18T17:53:34.000Z",
+      "updates": []
+    },
+    {
+      "id": "782a6901-20f1-47af-ab9d-f6635ae2ad2f",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-10-14T16:22:36.000Z",
+      "ended_at": "2026-10-16T22:49:58.000Z",
       "updates": []
     }
   ],
