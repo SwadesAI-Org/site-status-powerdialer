@@ -2511,6 +2511,10 @@
       "ended_at": null,
       "updates": [
         {
+          "at": "2026-12-28T08:53:44.622Z",
+          "words": "We are investigating a problem affecting PowerDialer.ai. It began 7 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
+        },
+        {
           "at": "2026-12-28T08:22:06.311Z",
           "words": "We are investigating a problem affecting PowerDialer.ai. It began 7 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
         },
@@ -2899,14 +2903,6 @@
       "updates": []
     },
     {
-      "id": "5c0aa1e2-a359-41cf-b969-2a8c75253ab4",
-      "impact": "Major outage",
-      "state": "resolved",
-      "started_at": "2026-12-21T17:37:56.000Z",
-      "ended_at": "2026-12-21T17:37:56.000Z",
-      "updates": []
-    },
-    {
       "id": "90d63bfc-e5e4-4c2d-9c7b-7f5f522891ac",
       "impact": "Major outage",
       "state": "resolved",
@@ -2962,6 +2958,14 @@
           "words": "We are investigating a problem affecting PowerDialer.ai. It began 6 days ago. Our next update will follow within 30 minutes, or sooner if anything changes."
         }
       ]
+    },
+    {
+      "id": "5c0aa1e2-a359-41cf-b969-2a8c75253ab4",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-21T17:37:56.000Z",
+      "ended_at": "2026-12-21T17:37:56.000Z",
+      "updates": []
     },
     {
       "id": "583d18a2-2490-423c-b85f-fdc891389b44",
@@ -3277,14 +3281,6 @@
       "updates": []
     },
     {
-      "id": "caa704f7-ba73-41b4-ade1-c2cd9ee8f7c9",
-      "impact": "Major outage",
-      "state": "resolved",
-      "started_at": "2026-12-18T18:43:39.000Z",
-      "ended_at": "2026-12-18T21:53:04.000Z",
-      "updates": []
-    },
-    {
       "id": "dc3d7fd5-3dd4-4fd1-ac69-ef902a337a6f",
       "impact": "Major outage",
       "state": "resolved",
@@ -3293,19 +3289,19 @@
       "updates": []
     },
     {
+      "id": "caa704f7-ba73-41b4-ade1-c2cd9ee8f7c9",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-18T18:43:39.000Z",
+      "ended_at": "2026-12-18T21:53:04.000Z",
+      "updates": []
+    },
+    {
       "id": "9ba654ee-d255-4af4-8374-bcf8b2b53086",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-12-18T18:43:23.000Z",
       "ended_at": "2026-12-18T21:52:37.000Z",
-      "updates": []
-    },
-    {
-      "id": "32422750-6013-450b-ae26-86aa8126762e",
-      "impact": "Major outage",
-      "state": "resolved",
-      "started_at": "2026-12-18T18:43:20.000Z",
-      "ended_at": "2026-12-18T18:43:20.000Z",
       "updates": []
     },
     {
@@ -3318,6 +3314,14 @@
     },
     {
       "id": "f049cd6c-22bc-4b84-8f20-7b29bab8925c",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-18T18:43:20.000Z",
+      "ended_at": "2026-12-18T18:43:20.000Z",
+      "updates": []
+    },
+    {
+      "id": "32422750-6013-450b-ae26-86aa8126762e",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-12-18T18:43:20.000Z",
@@ -3381,19 +3385,19 @@
       "updates": []
     },
     {
-      "id": "764825cb-54bb-4372-8c4d-8ec6ea0cdcfb",
-      "impact": "Major outage",
-      "state": "resolved",
-      "started_at": "2026-12-18T18:41:11.000Z",
-      "ended_at": "2026-12-18T21:51:39.000Z",
-      "updates": []
-    },
-    {
       "id": "aa432bae-cb6e-4dee-a8d5-3b68b1440513",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-12-18T18:41:11.000Z",
       "ended_at": "2026-12-18T21:53:03.000Z",
+      "updates": []
+    },
+    {
+      "id": "764825cb-54bb-4372-8c4d-8ec6ea0cdcfb",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-18T18:41:11.000Z",
+      "ended_at": "2026-12-18T21:51:39.000Z",
       "updates": []
     },
     {
