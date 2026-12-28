@@ -7735,6 +7735,10 @@
       "ended_at": null,
       "updates": [
         {
+          "at": "2026-12-28T10:01:45.452Z",
+          "words": "We are investigating a problem affecting PowerDialer.ai. It began 27 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
+        },
+        {
           "at": "2026-12-28T09:27:39.000Z",
           "words": "We are investigating a problem affecting PowerDialer.ai. It began 27 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
         },
@@ -7805,14 +7809,6 @@
       "updates": []
     },
     {
-      "id": "4a3deb18-ca93-47e2-b267-e8ecbd3eb5ff",
-      "impact": "Major outage",
-      "state": "ongoing",
-      "started_at": "2026-12-01T21:52:21.000Z",
-      "ended_at": null,
-      "updates": []
-    },
-    {
       "id": "e01f3efd-6074-438e-9233-c50b47fa46f4",
       "impact": "Major outage",
       "state": "ongoing",
@@ -7821,7 +7817,15 @@
       "updates": []
     },
     {
-      "id": "22651534-e590-4994-a154-bee00a26d248",
+      "id": "4a3deb18-ca93-47e2-b267-e8ecbd3eb5ff",
+      "impact": "Major outage",
+      "state": "ongoing",
+      "started_at": "2026-12-01T21:52:21.000Z",
+      "ended_at": null,
+      "updates": []
+    },
+    {
+      "id": "084085ac-d2ca-447d-a801-2aac7cae1b55",
       "impact": "Major outage",
       "state": "ongoing",
       "started_at": "2026-12-01T21:52:19.000Z",
@@ -7837,7 +7841,7 @@
       "updates": []
     },
     {
-      "id": "084085ac-d2ca-447d-a801-2aac7cae1b55",
+      "id": "22651534-e590-4994-a154-bee00a26d248",
       "impact": "Major outage",
       "state": "ongoing",
       "started_at": "2026-12-01T21:52:19.000Z",
@@ -7902,14 +7906,6 @@
       ]
     },
     {
-      "id": "591d7434-3955-46b0-8a2c-5b9875b98988",
-      "impact": "Major outage",
-      "state": "resolved",
-      "started_at": "2026-12-01T21:52:14.000Z",
-      "ended_at": "2026-12-01T21:53:25.000Z",
-      "updates": []
-    },
-    {
       "id": "031e09a5-4544-4ba6-9ca9-4ae78b9d57cb",
       "impact": "Major outage",
       "state": "ongoing",
@@ -7967,7 +7963,15 @@
       ]
     },
     {
-      "id": "2ad90fac-1f97-415c-bbce-1569d70014f3",
+      "id": "591d7434-3955-46b0-8a2c-5b9875b98988",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-01T21:52:14.000Z",
+      "ended_at": "2026-12-01T21:53:25.000Z",
+      "updates": []
+    },
+    {
+      "id": "5fa6a8ae-cbcc-4b63-97b9-bbfc822edc31",
       "impact": "Major outage",
       "state": "ongoing",
       "started_at": "2026-12-01T21:52:14.000Z",
@@ -8032,7 +8036,7 @@
       "updates": []
     },
     {
-      "id": "5fa6a8ae-cbcc-4b63-97b9-bbfc822edc31",
+      "id": "2ad90fac-1f97-415c-bbce-1569d70014f3",
       "impact": "Major outage",
       "state": "ongoing",
       "started_at": "2026-12-01T21:52:14.000Z",
