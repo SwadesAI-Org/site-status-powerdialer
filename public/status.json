@@ -1174,7 +1174,7 @@
       "updates": []
     },
     {
-      "id": "f49db2dd-a5f8-40e3-91c2-3f1bd61ea189",
+      "id": "f5a50da7-5994-414a-986c-6d7041df7598",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-12-22T06:15:48.000Z",
@@ -1182,7 +1182,7 @@
       "updates": []
     },
     {
-      "id": "f5a50da7-5994-414a-986c-6d7041df7598",
+      "id": "f49db2dd-a5f8-40e3-91c2-3f1bd61ea189",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-12-22T06:15:48.000Z",
@@ -5087,6 +5087,10 @@
       "started_at": "2026-12-14T19:18:04.000Z",
       "ended_at": null,
       "updates": [
+        {
+          "at": "2026-12-28T12:41:25.680Z",
+          "words": "A problem affecting PowerDialer.ai that we fixed earlier has come back, and we are working on it again. It began 14 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
+        },
         {
           "at": "2026-12-28T12:08:48.881Z",
           "words": "A problem affecting PowerDialer.ai that we fixed earlier has come back, and we are working on it again. It began 14 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
