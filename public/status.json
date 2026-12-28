@@ -8301,6 +8301,10 @@
       "ended_at": null,
       "updates": [
         {
+          "at": "2026-12-28T07:17:05.460Z",
+          "words": "We are investigating a problem affecting PowerDialer.ai. It began 33 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
+        },
+        {
           "at": "2026-12-28T06:45:00.589Z",
           "words": "We are investigating a problem affecting PowerDialer.ai. It began 32 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
         },
@@ -9414,7 +9418,7 @@
       "updates": []
     },
     {
-      "id": "a4c9abe3-c55f-48b8-ae8f-27d08584c109",
+      "id": "e8bf8fd5-b503-4f96-a0e5-d630e981352c",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-11-09T13:49:52.000Z",
@@ -9422,7 +9426,7 @@
       "updates": []
     },
     {
-      "id": "e8bf8fd5-b503-4f96-a0e5-d630e981352c",
+      "id": "a4c9abe3-c55f-48b8-ae8f-27d08584c109",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-11-09T13:49:52.000Z",
