@@ -16,12 +16,6 @@
       "uptime_percent": "100",
       "days": [
         {
-          "day": "2026-10-02",
-          "state": "no_data",
-          "outage_minutes": 0,
-          "degraded_minutes": 0
-        },
-        {
           "day": "2026-10-03",
           "state": "no_data",
           "outage_minutes": 0,
@@ -551,6 +545,12 @@
         },
         {
           "day": "2026-12-30",
+          "state": "operational",
+          "outage_minutes": 0,
+          "degraded_minutes": 0
+        },
+        {
+          "day": "2026-12-31",
           "state": "operational",
           "outage_minutes": 0,
           "degraded_minutes": 0
@@ -563,12 +563,6 @@
       "uptime_percent": "100",
       "days": [
         {
-          "day": "2026-10-02",
-          "state": "no_data",
-          "outage_minutes": 0,
-          "degraded_minutes": 0
-        },
-        {
           "day": "2026-10-03",
           "state": "no_data",
           "outage_minutes": 0,
@@ -1098,6 +1092,12 @@
         },
         {
           "day": "2026-12-30",
+          "state": "operational",
+          "outage_minutes": 0,
+          "degraded_minutes": 0
+        },
+        {
+          "day": "2026-12-31",
           "state": "operational",
           "outage_minutes": 0,
           "degraded_minutes": 0
@@ -1110,12 +1110,6 @@
       "uptime_percent": "100",
       "days": [
         {
-          "day": "2026-10-02",
-          "state": "no_data",
-          "outage_minutes": 0,
-          "degraded_minutes": 0
-        },
-        {
           "day": "2026-10-03",
           "state": "no_data",
           "outage_minutes": 0,
@@ -1645,6 +1639,12 @@
         },
         {
           "day": "2026-12-30",
+          "state": "operational",
+          "outage_minutes": 0,
+          "degraded_minutes": 0
+        },
+        {
+          "day": "2026-12-31",
           "state": "operational",
           "outage_minutes": 0,
           "degraded_minutes": 0
@@ -1657,12 +1657,6 @@
       "uptime_percent": "100",
       "days": [
         {
-          "day": "2026-10-02",
-          "state": "no_data",
-          "outage_minutes": 0,
-          "degraded_minutes": 0
-        },
-        {
           "day": "2026-10-03",
           "state": "no_data",
           "outage_minutes": 0,
@@ -2195,15 +2189,17 @@
           "state": "operational",
           "outage_minutes": 0,
           "degraded_minutes": 0
+        },
+        {
+          "day": "2026-12-31",
+          "state": "operational",
+          "outage_minutes": 0,
+          "degraded_minutes": 0
         }
       ]
     }
   ],
   "days": [
-    {
-      "day": "2026-10-02",
-      "state": "operational"
-    },
     {
       "day": "2026-10-03",
       "state": "operational"
@@ -2559,8 +2555,12 @@
     {
       "day": "2026-12-30",
       "state": "operational"
+    },
+    {
+      "day": "2026-12-31",
+      "state": "operational"
     }
   ],
   "incidents": [],
-  "written_at": "2026-12-30T05:01:42.913Z"
+  "written_at": "2026-12-31T05:01:40.669Z"
 }
